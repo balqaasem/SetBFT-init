@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-24.04
     if: ${{ github.repository == 'Cardinal-Cryptography/AlephBFT'}}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 0
           ref: "main"
